@@ -11,6 +11,7 @@
 3. What is an API and how do you use it?
 4. How do you debug a website problem?
 5. Show your best project and explain your role.
+6. What is version control, and how do you use Git and GitHub in a project?
 
 ## যেসব বিষয়ে প্রস্তুতি নেবেন
 
